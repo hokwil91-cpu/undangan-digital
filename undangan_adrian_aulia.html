@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17231f">
+<title>Adrian & Aulia — Wedding Invitation</title>
+<style>
+:root{--forest:#17231f;--sage:#596b59;--cream:#f1eadf;--gold:#c8ad7c;--ink:#28352d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--forest);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+button,a{font:inherit}.cover{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px;background:linear-gradient(180deg,rgba(15,26,22,.32),rgba(15,26,22,.88)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85') center/cover}
+.cover-inner{max-width:620px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}h1{font-size:clamp(48px,10vw,82px);font-weight:400;line-height:1.05;margin:20px 0;color:#fff5e8}.amp{color:var(--gold);font-style:italic}.date{letter-spacing:.18em;font:13px Arial,sans-serif;color:#f0dfc3}.open-btn,.action{border:1px solid var(--gold);background:transparent;color:var(--cream);padding:14px 24px;letter-spacing:.08em;cursor:pointer;text-decoration:none;display:inline-block;transition:.25s}.open-btn{margin-top:34px}.open-btn:hover,.action:hover{background:var(--gold);color:var(--forest)}
+main{display:none;background:var(--cream);color:var(--ink)}main.show{display:block}.section{padding:76px 22px;text-align:center;max-width:900px;margin:auto}.section.dark{background:var(--forest);color:var(--cream);max-width:none}.section h2{font-weight:400;font-size:clamp(30px,6vw,46px);margin:10px 0 20px}.section p{line-height:1.8;max-width:620px;margin:12px auto}.ornament{color:#9c8156;letter-spacing:.5em;margin:20px}.couple{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:35px auto}.person{padding:28px 15px;border:1px solid #c9bda9}.person h3{font-weight:400;font-size:27px;margin:10px}.person small{font:12px Arial,sans-serif;color:#6b7168}.photo{width:100%;height:280px;object-fit:cover;display:block;margin-bottom:18px}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto}.unit{min-width:76px;padding:15px 10px;border:1px solid #8d987f}.unit strong{display:block;font-size:30px;font-weight:400}.unit span{font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}.events{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px;margin:30px auto}.event{padding:25px;border:1px solid #65715f}.event h3{font-weight:400;font-size:25px}.event time{font:14px Arial,sans-serif;letter-spacing:.12em}.location{background:#e3dacb;padding:28px;max-width:650px;margin:28px auto}.rsvp{max-width:470px;margin:28px auto;text-align:left}.rsvp label{display:block;font:12px Arial,sans-serif;letter-spacing:.08em;margin:14px 0 6px}.rsvp input,.rsvp select{width:100%;padding:13px;border:1px solid #b9ad99;background:#fffaf2;color:var(--ink);font:15px Arial,sans-serif}.rsvp button{width:100%;margin-top:18px;background:var(--sage);color:white;border:0;padding:15px;cursor:pointer}.footer{padding:35px 20px;text-align:center;background:#111b17;color:#d9c7a5}.footer strong{font-size:28px;font-weight:400}
+@media(max-width:620px){.couple,.events{grid-template-columns:1fr}.photo{height:230px}.section{padding:58px 18px}}
+</style>
+</head>
+<body>
+<section class="cover" id="cover">
+ <div class="cover-inner">
+  <div class="eyebrow">The wedding of</div>
+  <h1>Adrian <span class="amp">&</span> Aulia</h1>
+  <div class="date">MINGGU · 27 JUNI 2027</div>
+  <button class="open-btn" onclick="openInvitation()">BUKA UNDANGAN</button>
+ </div>
+</section>
+<main id="invitation">
+ <section class="section">
+  <div class="eyebrow">A beautiful beginning</div>
+  <div class="ornament">✦ ❧ ✦</div>
+  <h2>Dengan penuh rasa syukur</h2>
+  <p>Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+  <div class="couple">
+   <article class="person">
+    <img class="photo" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85" alt="Foto ilustrasi mempelai wanita">
+    <h3>Aulia Rahma</h3><small>Putri dari Bapak Hendra<br>& Ibu Rina</small>
+   </article>
+   <article class="person">
+    <img class="photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85" alt="Foto ilustrasi mempelai pria">
+    <h3>Adrian Pratama</h3><small>Putra dari Bapak Ahmad<br>& Ibu Siti</small>
+   </article>
+  </div>
+ </section>
+ <section class="section dark">
+  <div class="eyebrow">Save the date</div><h2>27 · 06 · 2027</h2>
+  <p>Menghitung hari menuju awal cerita kami.</p>
+  <div class="countdown" aria-live="polite">
+   <div class="unit"><strong id="days">--</strong><span>Hari</span></div>
+   <div class="unit"><strong id="hours">--</strong><span>Jam</span></div>
+   <div class="unit"><strong id="minutes">--</strong><span>Menit</span></div>
+   <div class="unit"><strong id="seconds">--</strong><span>Detik</span></div>
+  </div>
+ </section>
+ <section class="section">
+  <div class="eyebrow">Wedding celebration</div><h2>Waktu & Acara</h2>
+  <div class="events">
+   <article class="event"><div class="ornament">❧</div><h3>Akad Nikah</h3><time>08.00 WITA</time><p>Minggu, 27 Juni 2027</p></article>
+   <article class="event"><div class="ornament">❧</div><h3>Resepsi</h3><time>11.00–14.00 WITA</time><p>Minggu, 27 Juni 2027</p></article>
+  </div>
+  <div class="location"><div class="eyebrow">Lokasi acara · contoh</div><h3>Grand Ballroom Garden Palace</h3><p>Banjarmasin, Kalimantan Selatan</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=gedung+pertemuan+Banjarmasin">LIHAT PETA</a></div>
+ </section>
+ <section class="section dark">
+  <div class="eyebrow">Kindly respond</div><h2>Konfirmasi Kehadiran</h2>
+  <p>Silakan isi konfirmasi berikut sebagai contoh interaksi RSVP.</p>
+  <form class="rsvp" id="rsvpForm">
+   <label for="guest">NAMA</label><input id="guest" required placeholder="Nama Anda">
+   <label for="attendance">KONFIRMASI</label><select id="attendance"><option>Hadir</option><option>Belum dapat hadir</option></select>
+   <label for="count">JUMLAH TAMU</label><select id="count"><option>1 orang</option><option>2 orang</option><option>3 orang</option><option>4 orang</option></select>
+   <button type="submit">KIRIM KONFIRMASI</button>
+  </form>
+  <p id="response" aria-live="polite"></p>
+ </section>
+ <footer class="footer"><div class="eyebrow">With love</div><p>Terima kasih atas doa dan restunya.</p><strong>Adrian & Aulia</strong></footer>
+</main>
+<script>
+function openInvitation(){document.getElementById('invitation').classList.add('show');document.getElementById('cover').style.display='none';window.scrollTo(0,0)}
+const target=new Date('2027-06-27T08:00:00+08:00').getTime();
+function tick(){let diff=Math.max(0,target-Date.now());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};for(const [id,v] of Object.entries(vals))document.getElementById(id).textContent=String(v).padStart(2,'0')}
+tick();setInterval(tick,1000);
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('guest').value;const attendance=document.getElementById('attendance').value;const count=document.getElementById('count').value;document.getElementById('response').textContent=`Terima kasih, ${name}. Konfirmasi demo: ${attendance} · ${count}. Data ini hanya tampil di halaman ini dan belum dikirim ke penyelenggara.`;});
+</script>
+</body>
+</html>
